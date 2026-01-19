@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "19057429874",
+    "project_id": "frutilix",
+    "storage_bucket": "frutilix.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:19057429874:android:d5cdcd1ee51025253be1eb",
+        "android_client_info": {
+          "package_name": "com.example.frutilix"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "19057429874-heontjsdghvpdmj8n6sgc41upg2d12e3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.frutilix",
+            "certificate_hash": "06b6c1ff13c804caace21d28842be5219d554e1b"
+          }
+        },
+        {
+          "client_id": "19057429874-835so37bbu1ei4amh6c9t86evkh2qi3e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC84mzvAM-SkUBHDDOcHho61EgWmsWpMlk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "19057429874-835so37bbu1ei4amh6c9t86evkh2qi3e.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

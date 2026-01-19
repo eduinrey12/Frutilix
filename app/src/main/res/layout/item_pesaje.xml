@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardBackgroundColor="@color/fondo_2"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="2dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Franja de Color Lateral -->
+        <View
+            android:id="@+id/franjaColor"
+            android:layout_width="4dp"
+            android:layout_height="0dp"
+            android:background="@color/primario"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Icono de Fruta -->
+        <ImageView
+            android:id="@+id/iconoFrutaPesaje"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="12dp"
+            android:padding="12dp"
+            android:src="@drawable/ic_fruta"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/franjaColor"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/primario" />
+
+        <!-- Nombre de la Fruta -->
+        <TextView
+            android:id="@+id/txtNombreFrutaPesaje"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="8dp"
+            android:text="Manzana"
+            android:textColor="@color/titulo"
+            android:textSize="16sp"
+            android:fontFamily="sans-serif-medium"
+            android:maxLines="1"
+            android:ellipsize="end"
+            app:layout_constraintEnd_toStartOf="@+id/txtPesoPesaje"
+            app:layout_constraintStart_toEndOf="@+id/iconoFrutaPesaje"
+            app:layout_constraintTop_toTopOf="@+id/iconoFrutaPesaje" />
+
+        <!-- Fecha y Hora -->
+        <LinearLayout
+            android:id="@+id/layoutFecha"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            app:layout_constraintBottom_toBottomOf="@+id/iconoFrutaPesaje"
+            app:layout_constraintEnd_toStartOf="@+id/txtPesoPesaje"
+            app:layout_constraintStart_toEndOf="@+id/iconoFrutaPesaje"
+            app:layout_constraintTop_toBottomOf="@+id/txtNombreFrutaPesaje">
+
+            <ImageView
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:src="@drawable/ic_reloj"
+                app:tint="@color/descripcion" />
+
+            <TextView
+                android:id="@+id/txtFechaPesaje"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:text="18 Ene, 10:30"
+                android:textColor="@color/descripcion"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+        <!-- Peso (Grande, a la derecha) -->
+        <TextView
+            android:id="@+id/txtPesoPesaje"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="18.50"
+            android:textColor="@color/primario"
+            android:textSize="24sp"
+            android:fontFamily="sans-serif-medium"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/txtUnidadPesaje"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/txtUnidadPesaje"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text="kg"
+            android:textColor="@color/descripcion"
+            android:textSize="14sp"
+            app:layout_constraintBottom_toBottomOf="@+id/txtPesoPesaje"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

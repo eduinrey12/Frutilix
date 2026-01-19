@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primario">#23AB49</color>
+    <color name="segundario">#E82915</color>
+
+    <color name="titulo">#FFFFFE</color>
+    <color name="subtitulo">#697B87</color>
+    <color name="descripcion">#697B87</color>
+
+    <color name="fondo_1">#0D1F29</color>
+    <color name="fondo_2">#193544</color>
+
+    <color name="blanco">#ffffff</color>
+    <color name="negro">#000000</color>
+
+    <color name="correcto">#04a45b</color>
+    <color name="aviso">#e4ca04</color>
+    <color name="error">#f40901</color>
+
+    <color name="texto_sobre_blanco">#0A0D0E</color>
+</resources>
